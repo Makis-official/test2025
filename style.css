@@ -1,0 +1,31 @@
+.main-block {
+    display: flex;
+    justify-content: space-between;
+
+    /* column-gap: 50px; */
+
+    width: 1200px;
+    margin: 100px auto;
+
+    /* margin: 100px auto 0 auto; */
+}
+
+p {
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+}
+
+body {
+    background-color: rgb(12, 61, 125);
+
+    /* background: #B0E0E6; */
+
+    width: 100%;
+}
+
+.block {
+    width: 400px;
+    padding: 30px;
+    border: 2px solid white;
+}
